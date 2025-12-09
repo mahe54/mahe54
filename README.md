@@ -1,1 +1,1 @@
-![github profile](https://github.com/user-attachments/assets/5720cb8e-94e5-48df-906a-8579fbbf076e)
+![github profile](https://github.com/user-attachments/assets/17283d29-c0b6-41e6-825e-c91a36c82150)
